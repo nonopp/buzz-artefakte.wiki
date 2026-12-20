@@ -1,5 +1,7 @@
 # Curso de Buzz y plugins
 
+*Idioma: Español · [English version](EN-Home)*
+
 Bienvenido a la wiki de `buzz-artefakte` (fork `nonopp`). Aquí tienes un **curso corto pero completo** sobre Buzz: qué es, cómo se usa, cómo funcionan sus plugins, y finalmente el **plugin de Tickets** que estamos desarrollando en esta fork.
 
 El curso está pensado para leerse en orden, pero cada capítulo se sostiene por sí solo.
